@@ -15,11 +15,11 @@ jobs:
     timeout-minutes: 5
     steps:
       # Rules and script come from the base branch, so a PR cannot loosen its own gate.
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           ref: ${{ github.event.pull_request.base.sha }}
           path: base
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           path: head
       - name: List changed files and labels
